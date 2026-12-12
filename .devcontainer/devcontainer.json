@@ -42,7 +42,7 @@
         "workbench.startupEditor": "newUntitledFile",
         "workbench.editor.enablePreview": false,
         "notebook.codeActionsOnSave": {
-          "source.organizeImports": "explicit",
+          "source.organizeImports": "explicit"
         }
       },
       "extensions": [
