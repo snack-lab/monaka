@@ -4,12 +4,18 @@ sdks:
   - name: project-base
   - name: node
     channel: 24/stable
-  - name: rust
-    channel: latest/stable
     slots:
       caddy:
         interface: tunnel
         endpoint: localhost:3000
+  - name: copilot
+    channel: latest/stable
+  # - name: codex
+  #   channel: latest/stable
+  # - name: claude-code
+  #   channel: latest/stable
+  # - name: agy
+  #   channel: latest/stable
   - name: system
     plugs:
       caddy:

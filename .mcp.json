@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "Astro docs": {
+      "type": "http",
+      "url": "https://mcp.docs.astro.build/mcp"
+    },
+    "mdn": {
+      "url": "https://mcp.mdn.mozilla.net/",
+      "type": "http",
+      "headers": {
+        "X-Moz-1st-Party-Data-Opt-Out": 1
+      }
+    }
+  }
+}

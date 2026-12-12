@@ -33,7 +33,9 @@ RUN --mount=type=cache,id=monaka_apt_cache,target=/var/cache/apt,sharing=locked 
   && apt-get -qq install -y --no-install-recommends \
   dumb-init \
   locales \
-  git > /dev/null
+  curl \
+  git \
+  ca-certificates > /dev/null
 
 # locale
 RUN localedef -f UTF-8 -i ja_JP ja_JP.UTF-8
