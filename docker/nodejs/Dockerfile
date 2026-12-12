@@ -7,7 +7,7 @@ FROM node:${NODE_VERSION}-trixie-slim AS build
 WORKDIR /app
 RUN --mount=type=cache,id=cs_app_node,target=/tmp/.npm \
   npm_config_cache=/tmp/.npm \
-  npm i -g --no-audit --progress=false npm @github/copilot
+  npm i -g --no-audit --progress=false npm @github/copilot @openai/codex @anthropic-ai/claude-code
 COPY ./src/package.json ./src/package-lock.json ./
 RUN --mount=type=cache,id=monaka_npm,target=/tmp/npm \
   npm_config_cache=/tmp/npm \
@@ -52,6 +52,9 @@ WORKDIR /workspaces/monaka/src
 # copy src
 COPY --chown=${USER_NAME}:${USER_GROUP} ./src ./
 COPY --from=build --chown=${USER_NAME}:${USER_GROUP} /app/node_modules ./node_modules
+
+RUN curl -fsSL https://antigravity.google/cli/install.sh | bash
+ENV PATH="/home/node/.local/bin:${PATH}"
 
 # CMD ["dumb-init", "node", "app.js"]
 CMD ["dumb-init", "node", "--watch", "app.js"]
