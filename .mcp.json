@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mdn": {
+      "url": "https://mcp.mdn.mozilla.net/",
+      "type": "http",
+      "headers": {
+        "X-Moz-1st-Party-Data-Opt-Out": 1
+      }
+    }
+  }
+}
