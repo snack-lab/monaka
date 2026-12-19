@@ -1,0 +1,40 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/settings.json",
+  "permissions": {
+    "allow": [
+      "command(npm test)",
+      "command(npm run)",
+      "command(git status)",
+      "command(git diff)",
+      "command(git log)",
+      "command(touch)",
+      "command(mkdir)",
+      "command(cp)",
+      "read_url(code.claude.com)",
+      "read_url(docs.claude.com)",
+      "read_url(platform.claude.com)",
+      "read_url(developers.cloudflare.com)"
+    ],
+    "deny": [
+      "command(sudo)",
+      "command(rm -rf)",
+      "command(ssh)",
+      "command(scp)",
+      "command(sftp)",
+      "command(telnet)",
+      "command(ftp)",
+      "command(git pull --force)",
+      "command(git pull -f)",
+      "command(git reset --hard)",
+      "command(git clean -fd)",
+      "command(git branch -D)",
+      "command(git checkout --)"
+    ],
+    "ask": [
+      "command(rm)",
+      "command(git push)",
+      "command(git pull)",
+      "command(curl)"
+    ]
+  }
+}
