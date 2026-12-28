@@ -1,0 +1,7 @@
+# model = ""
+approval_request = "on-request"
+sandbox_mode = "workspace-write"
+model_reasoning_effort = "high"
+
+[tui]
+status_line = ["model-with-reasoning","current-dir","model","project-name","git-branch","context-remaining","five-hour-limit"]
